@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-054926-2FE5-NormalizedPureConditionAndRankLoss",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "eb9474fb3a61211bb879e71931a3d6db631be368103942c4a43800030b85d9fb",
+      "source": {
+        "revision": "6a94863cc012abbb1c1875914e1f53bd4cb63269",
+        "path": "README.md",
+        "sha256": "429d454c223f7d6a9a0b1d17bd93766f4d5e61edd32c7a705d9e46c2aba29e78",
+        "authors": [
+          "Neil L. White",
+          "Walter Whiteley"
+        ],
+        "locator": "p. 3, Pure condition zero locus",
+        "prior_credit": "White and Whiteley developed the pure condition construction recalled by Dubin and Peled."
+      },
+      "reading": {
+        "en": {
+          "statement": "There is a real polynomial $P$ of degree $d(n-d)$ in the vertex coordinates such that every tied determinant equals, up to a fixed sign for each ordering, the corresponding tied determinant of the complete anchor graph times $P$. At every placement $p$, $P(p)=0$ exactly when the rigidity rows are dependent.",
+          "title": "The pure condition and rank loss in minimally rigid graphs",
+          "value": "One polynomial records rank loss independently of the auxiliary bar positions."
+        },
+        "zh": {
+          "statement": "存在顶点坐标的实多项式 $P$，总次数为 $d(n-d)$。每种增广行列式均等于锚点完全图的对应增广行列式乘 $P$，允许每个排序有一个固定符号。对任意实现 $p$，$P(p)=0$ 当且仅当刚性矩阵的行线性相关。",
+          "title": "极小刚性图的纯条件与降秩",
+          "value": "一个多项式即可刻画与辅助点位置无关的降秩现象。"
+        }
+      }
+    }
+  }
 }
