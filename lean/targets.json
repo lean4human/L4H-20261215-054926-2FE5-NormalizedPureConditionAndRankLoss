@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "eb9474fb3a61211bb879e71931a3d6db631be368103942c4a43800030b85d9fb",
-      "source": {
-        "revision": "6a94863cc012abbb1c1875914e1f53bd4cb63269",
-        "path": "README.md",
-        "sha256": "429d454c223f7d6a9a0b1d17bd93766f4d5e61edd32c7a705d9e46c2aba29e78",
-        "authors": [
-          "Neil L. White",
-          "Walter Whiteley"
-        ],
-        "locator": "p. 3, Pure condition zero locus",
-        "prior_credit": "White and Whiteley developed the pure condition construction recalled by Dubin and Peled."
-      },
       "reading": {
         "en": {
           "statement": "There is a real polynomial $P$ of degree $d(n-d)$ in the vertex coordinates such that every tied determinant equals, up to a fixed sign for each ordering, the corresponding tied determinant of the complete anchor graph times $P$. At every placement $p$, $P(p)=0$ exactly when the rigidity rows are dependent.",
@@ -36,7 +23,44 @@
           "title": "极小刚性图的纯条件与降秩",
           "value": "一个多项式即可刻画与辅助点位置无关的降秩现象。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A simplex gives a bracket of degree equal to the dimension.",
+        "correspondence": {
+          "conclusion": "There is a real polynomial $P$ of degree $d(n-d)$ in the vertex coordinates such that every tied determinant equals, up to a fixed sign for each ordering, the corresponding tied determinant of the complete anchor graph times $P$. At every placement $p$, $P(p)=0$ exactly when the rigidity rows are dependent.",
+          "correspondence": "A single polynomial precedes every anchor choice. Signs may depend on orderings but are fixed before evaluating the variables. Rank loss is row dependence at this edge count.",
+          "definitions": "Let $d\\ge1$, $n\\ge d+1$, and let a labelled graph have $dn-\\binom{d+1}2$ edges and a rigidity matrix of full row rank at every placement in $\\mathbb R^d$ with algebraically independent coordinates over $\\mathbb Q$. For each ordered list of $d$ distinct anchors, add $d-i+1$ bars from the $i$th anchor to arbitrary auxiliary points.",
+          "hypotheses": "Generic rigidity and the prescribed number of rows are both required.",
+          "reviewer": "site-review-rQRg3CzRn01TChAEYvYw5vvwPXTRHE43rcFmgTWo3b0",
+          "scope": "p. 3, Pure condition zero locus",
+          "source_statement": "For a minimally d-rigid graph G, White and Whiteley [26]\nproved that these exceptional realizations are precisely the zero set of a polynomial of\ndegree d(n−d) in the vertex coordinates, called the pure condition polynomial of G and\ndenoted by PG. This polynomial is defined up to an overall sign."
+        },
+        "dependencies": "Multivariate real polynomials, matrix rank, determinants and finite equivalences.",
+        "domains": "Finite graphs and real Euclidean coordinates.",
+        "evidence": {
+          "audit_sha256": "c79d12a125bbafb051a5e047233e6314aba07dda8dac4c9a07585eae7a583f60",
+          "owner_pull_request": 1,
+          "proposal_sha256": "95a84d5bacfa4f900bcf58f7b38025ae2b017775431e51d65f0d752587126690"
+        },
+        "nonvacuity": "An affinely independent simplex has independent rigidity rows.",
+        "preparer": "site-publication-6a94863cc012abbb1c1875914e1f53bd4cb63269",
+        "reviewer": "site-review-rQRg3CzRn01TChAEYvYw5vvwPXTRHE43rcFmgTWo3b0",
+        "source_sha256": "429d454c223f7d6a9a0b1d17bd93766f4d5e61edd32c7a705d9e46c2aba29e78",
+        "target_digest": "eb9474fb3a61211bb879e71931a3d6db631be368103942c4a43800030b85d9fb"
+      },
+      "source": {
+        "authors": [
+          "Neil L. White",
+          "Walter Whiteley"
+        ],
+        "locator": "p. 3, Pure condition zero locus",
+        "path": "README.md",
+        "prior_credit": "White and Whiteley developed the pure condition construction recalled by Dubin and Peled.",
+        "revision": "6a94863cc012abbb1c1875914e1f53bd4cb63269",
+        "sha256": "429d454c223f7d6a9a0b1d17bd93766f4d5e61edd32c7a705d9e46c2aba29e78"
+      },
+      "state": "ready",
+      "target_digest": "eb9474fb3a61211bb879e71931a3d6db631be368103942c4a43800030b85d9fb"
     }
   }
 }
