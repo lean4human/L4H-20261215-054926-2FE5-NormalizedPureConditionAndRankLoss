@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For a simplex the degree becomes d and the determinant test is affine dependence of the whole simplex.",
+      "clause": "purezero",
+      "conclusion": "The normalized polynomial has the specified total degree and its vanishing is equivalent to rank failure.",
+      "definitions": "The polynomial variables pair vertex and coordinate indices and eval substitutes the placement for these variables.",
+      "dependencies": "The complete anchor determinant fixes the factor up to sign as on page five.",
+      "hypotheses": "There are at least d plus one vertices, and the graph has the exact full generic row count.",
+      "nonvacuity": "A standard simplex is full rank and its bracket is nonzero, so the required polynomial need not vanish everywhere.",
+      "quantifiers": "The statement ranges over each minimally rigid graph and requires one polynomial that works at every real placement.",
+      "scope_and_credit": "The cited pure condition is due to White and Whiteley and its degree and zero locus are stated on page three.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "95a84d5bacfa4f900bcf58f7b38025ae2b017775431e51d65f0d752587126690",
+  "repository": "lean4human/L4H-20261215-054926-2FE5-NormalizedPureConditionAndRankLoss",
+  "reviewer_operation": "site-review-rQRg3CzRn01TChAEYvYw5vvwPXTRHE43rcFmgTWo3b0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The statement ranges over each minimally rigid graph and requires one polynomial that works at every real placement. The normalized polynomial has the specified total degree and its vanishing is equivalent to rank failure. The complete anchor determinant fixes the factor up to sign as on page five. The cited pure condition is due to White and Whiteley and its degree and zero locus are stated on page three.",
+  "source_digest": "429d454c223f7d6a9a0b1d17bd93766f4d5e61edd32c7a705d9e46c2aba29e78",
+  "target_id": "proposition"
+}
